@@ -1,5 +1,8 @@
 <?php
+require_once __DIR__ . '/includes/db.php';
 
+$pdo = getPDO();
+echo "succes";
 
 ?>
 
