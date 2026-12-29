@@ -1,3 +1,5 @@
+USE skillswap
+
 --1
 SELECT *, u.nom FROM ateliers AS a JOIN utilisateurs AS u ON a.animateur_id = u.id;
 
